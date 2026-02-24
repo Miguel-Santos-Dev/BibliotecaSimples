@@ -7,16 +7,18 @@ public class Main {
 
         // Neste projeto, estou tentando faze-lo manualmente, sem copiar e colar, testando meus conhecimentos de Java e POO.
 
-
+            //Construtores
             Biblioteca biblioteca = new Biblioteca();
             Scanner scanner = new Scanner(System.in);
+
+            //Variáveis locais
             int opcao = 0;
             String titulo;
             String autor;
             int quantidade;
 
             while (opcao != 4){
-                //Loop do Menu do usuário.
+                //Loop do Menu do usuário. Irá ficar na tela até que o usuário digite uma opção válida;
                 System.out.println("Deseja dicionar um livro? \n 1 - Sim \n 2 - Listar livros \n 3 - Pegar Livro \n 4 - Não");
                 opcao = scanner.nextInt();
                 scanner.nextLine();
@@ -69,7 +71,7 @@ public class Main {
                 }
 
             } else if (opcao == 4) {
-
+                //Para a execução do programa
                 System.out.println("Saindo do sistema...");
             }
             else {

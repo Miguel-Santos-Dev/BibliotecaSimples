@@ -5,7 +5,7 @@ public class Livro {
     private int quantidade;
     private Boolean disponivel;
 
-
+    //Construtor da classe Livro
     public Livro(String titulo, String autor, int quantidade) {
 
         this.titulo = titulo;
@@ -14,13 +14,13 @@ public class Livro {
         this.disponivel = true;
     }
 
+    //Getters
     public String getTitulo() {
         return titulo;
     }
 
     public String getAutor() {
         return autor;
-
     }
 
     public Boolean isDisponivel() {
@@ -34,6 +34,7 @@ public class Livro {
         return quantidade;
     }
 
+    //Setters
     public void setDisponivel(boolean status) {
         this.disponivel = status;
     }
@@ -42,6 +43,7 @@ public class Livro {
         this.quantidade = totalDeLivro;
     }
 
+    //Como o título do livro e o nome do autor são constantes, não tem motivo para haver um "set" para eles.
 
 
 

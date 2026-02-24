@@ -29,9 +29,11 @@ public class Biblioteca {
 
     public void emprestarLivro(String buscarTitulo){
 
+        //Esse for é responsável por buscar o título a ser pego dentro da "estante" da biblioteca.
         for (Livro livro : estante){
             if (livro.getTitulo().equalsIgnoreCase(buscarTitulo)){
 
+                //Se o livro estiver disponível, o programa irá diminuir 1 unidade do livro selecionado.
                 if (livro.isDisponivel()){
                     livro.setQuantidade(livro.getQuantidade() - 1);
                     System.out.println("sucesso! Você pegou um livro: " + livro.getTitulo());
@@ -44,6 +46,7 @@ public class Biblioteca {
             }
             return;
         }
+        //Caso o for não encontre o livro.
         System.out.println("Livro não encontrado");
     }
 }
