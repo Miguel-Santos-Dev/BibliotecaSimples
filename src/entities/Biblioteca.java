@@ -1,7 +1,7 @@
+package entities;
 import java.util.ArrayList;
 
 public class Biblioteca {
-
 
     private final ArrayList<Livro> estante;
 
@@ -13,20 +13,16 @@ public class Biblioteca {
     public void adicionarLivro(Livro novolivro){
         //Adiciona o objeto do novo Livro criado na estante da biblioteca.
         estante.add(novolivro);
-
     }
 
     public void listarLivros(){
         //Lista todos os livros da estante.
-        System.out.println("\n--- Livros na Biblioteca ---\n");
+        System.out.println("\n--- Livros na entities.Biblioteca ---\n");
 
         for (Livro livro : estante){
-
             System.out.println("Título: " + livro.getTitulo() + " | Autor: " + livro.getAutor() + " Quantidade: " + livro.getQuantidade());
-
         }
     }
-
     public void emprestarLivro(String buscarTitulo){
 
         //Esse for é responsável por buscar o título a ser pego dentro da "estante" da biblioteca.
@@ -40,9 +36,7 @@ public class Biblioteca {
                 } else if (livro.getQuantidade() == 0) {
                     livro.setDisponivel(false);
                     System.out.println("Humm... Parece que não temos este livro no momento.");
-
                 }
-
             }
             return;
         }
